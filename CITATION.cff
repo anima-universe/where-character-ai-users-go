@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below and link to the report."
+title: "Where are Character.AI users going? Search and app store data"
+type: dataset
+authors:
+  - name: "Amavie"
+    website: "https://amavie.ai"
+abstract: >-
+  Weekly US Bing search impressions and daily App Store and Google Play rating counts for Character.AI and the apps
+  people name as alternatives, from before the October 2026 bankruptcy filing to today.
+url: "https://amavie.ai/where-character-ai-users-go"
+repository: "https://github.com/anima-universe/where-character-ai-users-go"
+license: CC-BY-4.0
+keywords:
+  - Character.AI
+  - AI companions
+  - app store ratings
+  - search data
+  - open data
+date-released: "2026-11-05"

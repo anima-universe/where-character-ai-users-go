@@ -4,7 +4,8 @@ The public data behind the report [Where are Character.AI users going?](https://
 weekly US searches and daily app store ratings for Character.AI and the apps people name as alternatives, from before the
 October 2026 bankruptcy filing to today.
 
-Free to use under [Creative Commons Attribution 4.0](LICENSE.md): credit Amavie and link to the report.
+Free to use under [Creative Commons Attribution 4.0](LICENSE): credit Amavie and link to the report. GitHub's
+"Cite this repository" gives the citation from [CITATION.cff](CITATION.cff).
 
 ## Files
 
