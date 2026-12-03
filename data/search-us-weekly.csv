@@ -23,6 +23,7 @@ week_ending,phrase,searches_containing_phrase,exact_searches
 2026-11-07,chai ai,1270,1078
 2026-11-14,chai ai,1289,1014
 2026-11-21,chai ai,1397,1121
+2026-11-28,chai ai,1210,996
 2026-06-06,character ai,28435,26104
 2026-06-13,character ai,29929,27323
 2026-06-20,character ai,31287,28259
@@ -47,6 +48,7 @@ week_ending,phrase,searches_containing_phrase,exact_searches
 2026-11-07,character ai,23944,21898
 2026-11-14,character ai,22813,21096
 2026-11-21,character ai,23558,21579
+2026-11-28,character ai,23892,21880
 2026-06-06,character ai alternative,25,9
 2026-06-13,character ai alternative,32,0
 2026-06-20,character ai alternative,118,15
@@ -71,6 +73,7 @@ week_ending,phrase,searches_containing_phrase,exact_searches
 2026-11-07,character ai alternative,60,0
 2026-11-14,character ai alternative,55,6
 2026-11-21,character ai alternative,72,4
+2026-11-28,character ai alternative,71,0
 2026-06-06,character ai alternatives,149,149
 2026-06-13,character ai alternatives,134,134
 2026-06-20,character ai alternatives,144,144
@@ -95,12 +98,14 @@ week_ending,phrase,searches_containing_phrase,exact_searches
 2026-11-07,character ai alternatives,98,92
 2026-11-14,character ai alternatives,123,123
 2026-11-21,character ai alternatives,139,139
+2026-11-28,character ai alternatives,113,105
 2026-10-17,character ai bankruptcy,318,298
 2026-10-24,character ai bankruptcy,63,63
 2026-10-31,character ai bankruptcy,34,34
 2026-11-07,character ai bankruptcy,35,35
 2026-11-14,character ai bankruptcy,27,27
 2026-11-21,character ai bankruptcy,15,15
+2026-11-28,character ai bankruptcy,24,24
 2026-06-06,emochi,4619,3065
 2026-06-13,emochi,6480,3871
 2026-06-20,emochi,5345,3406
@@ -125,12 +130,14 @@ week_ending,phrase,searches_containing_phrase,exact_searches
 2026-11-07,emochi,8221,5387
 2026-11-14,emochi,8661,5845
 2026-11-21,emochi,9181,5983
+2026-11-28,emochi,9929,6525
 2026-10-17,is character ai shutting down,50,50
 2026-10-24,is character ai shutting down,24,24
 2026-10-31,is character ai shutting down,24,24
 2026-11-07,is character ai shutting down,25,25
 2026-11-14,is character ai shutting down,12,12
 2026-11-21,is character ai shutting down,20,20
+2026-11-28,is character ai shutting down,20,20
 2026-06-06,janitor ai,27592,26778
 2026-06-13,janitor ai,27548,26858
 2026-06-20,janitor ai,28403,27615
@@ -155,6 +162,7 @@ week_ending,phrase,searches_containing_phrase,exact_searches
 2026-11-07,janitor ai,31780,30751
 2026-11-14,janitor ai,29166,28581
 2026-11-21,janitor ai,43817,38163
+2026-11-28,janitor ai,29941,29283
 2026-06-06,kindroid,1223,664
 2026-06-13,kindroid,1305,678
 2026-06-20,kindroid,1098,549
@@ -179,6 +187,7 @@ week_ending,phrase,searches_containing_phrase,exact_searches
 2026-11-07,kindroid,2213,1302
 2026-11-14,kindroid,2407,1267
 2026-11-21,kindroid,2378,1180
+2026-11-28,kindroid,2111,1179
 2026-06-06,nomi ai,381,301
 2026-06-13,nomi ai,414,345
 2026-06-20,nomi ai,405,334
@@ -203,6 +212,7 @@ week_ending,phrase,searches_containing_phrase,exact_searches
 2026-11-07,nomi ai,494,318
 2026-11-14,nomi ai,447,286
 2026-11-21,nomi ai,526,366
+2026-11-28,nomi ai,498,330
 2026-06-06,perchance ai chat,2607,2352
 2026-06-13,perchance ai chat,2759,2394
 2026-06-20,perchance ai chat,2381,2142
@@ -227,6 +237,7 @@ week_ending,phrase,searches_containing_phrase,exact_searches
 2026-11-07,perchance ai chat,2754,2532
 2026-11-14,perchance ai chat,3096,2868
 2026-11-21,perchance ai chat,3047,2837
+2026-11-28,perchance ai chat,3570,3381
 2026-06-06,polybuzz,119763,59512
 2026-06-13,polybuzz,124754,60151
 2026-06-20,polybuzz,129449,60962
@@ -251,6 +262,7 @@ week_ending,phrase,searches_containing_phrase,exact_searches
 2026-11-07,polybuzz,89961,64150
 2026-11-14,polybuzz,84513,60569
 2026-11-21,polybuzz,79969,58260
+2026-11-28,polybuzz,95497,70283
 2026-06-06,replika,568,398
 2026-06-13,replika,599,442
 2026-06-20,replika,519,406
@@ -275,6 +287,7 @@ week_ending,phrase,searches_containing_phrase,exact_searches
 2026-11-07,replika,504,368
 2026-11-14,replika,426,302
 2026-11-21,replika,526,388
+2026-11-28,replika,558,375
 2026-06-06,sillytavern,345,272
 2026-06-13,sillytavern,256,210
 2026-06-20,sillytavern,298,242
@@ -299,6 +312,7 @@ week_ending,phrase,searches_containing_phrase,exact_searches
 2026-11-07,sillytavern,398,302
 2026-11-14,sillytavern,339,278
 2026-11-21,sillytavern,370,300
+2026-11-28,sillytavern,358,298
 2026-06-06,talkie ai,10557,8821
 2026-06-13,talkie ai,11596,9614
 2026-06-20,talkie ai,12441,10325
@@ -323,6 +337,7 @@ week_ending,phrase,searches_containing_phrase,exact_searches
 2026-11-07,talkie ai,9885,8636
 2026-11-14,talkie ai,9300,8061
 2026-11-21,talkie ai,9788,8322
+2026-11-28,talkie ai,12382,10626
 2026-06-06,zeta ai,1504,1394
 2026-06-13,zeta ai,1619,1511
 2026-06-20,zeta ai,1671,1486
@@ -347,3 +362,4 @@ week_ending,phrase,searches_containing_phrase,exact_searches
 2026-11-07,zeta ai,10637,9647
 2026-11-14,zeta ai,11151,10190
 2026-11-21,zeta ai,11772,10540
+2026-11-28,zeta ai,9225,8208
